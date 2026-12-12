@@ -4,3 +4,7 @@ __pycache__/
 *.pyc
 .venv/
 .env
+backend/data/
+backend/outputs/
+outputs/
+.pytest_cache/
