@@ -1,0 +1,60 @@
+{
+  "_note": "두 모델(Flash, ACE-Step 1.5)에 똑같이 넣는 테스트용 곡입니다. 가사는 이 테스트를 위해 새로 썼고, 실존 곡·가수 이름·가수 목소리 요청은 넣지 않았습니다. caption은 영어, lyrics는 노래할 언어로 씁니다. duration은 초 단위이고, 빼면 모델이 길이를 정합니다. 곡을 바꾸거나 늘리려면 같은 형식으로 항목을 추가하면 됩니다.",
+  "samples": [
+    {
+      "id": "ko_birthday_acoustic",
+      "language": "ko",
+      "caption": "warm acoustic pop birthday song, fingerpicked acoustic guitar, soft piano, light hand claps, gentle female vocal, cozy and heartfelt",
+      "bpm": 96,
+      "keyscale": "G major",
+      "timesignature": "4",
+      "seed": 1001,
+      "lyrics": "[Verse 1]\n아침 햇살이 창문을 두드려\n오늘은 너의 날이라고 말해\n작은 케이크 위에 촛불 하나\n서연아 너를 위해 켜 둘게\n\n[Chorus]\n생일 축하해 내 소중한 사람\n네가 웃으면 세상이 환해져\n올해도 너의 하루하루가\n따뜻한 노래로 가득하길\n\n[Verse 2]\n힘들었던 날도 잘 견뎌 왔지\n그 모든 걸음이 참 대견해\n오늘만큼은 걱정 내려놓고\n마음껏 웃어도 괜찮아\n\n[Chorus]\n생일 축하해 내 소중한 사람\n네가 웃으면 세상이 환해져\n올해도 너의 하루하루가\n따뜻한 노래로 가득하길\n\n[Outro]\n생일 축하해 서연아\n언제나 네 편이 될게",
+      "duration": 120
+    },
+    {
+      "id": "ko_anniversary_rnb",
+      "language": "ko",
+      "caption": "smooth R&B love ballad for an anniversary, electric piano, warm bass, soft drums, tender male vocal, romantic late-night mood",
+      "bpm": 72,
+      "keyscale": "E♭ major",
+      "timesignature": "4",
+      "seed": 2002,
+      "lyrics": "[Verse 1]\n처음 만난 그 봄날의 카페\n어색하게 웃던 너의 얼굴\n벌써 세 번째 봄이 돌아와\n오늘도 나는 너를 바라봐\n\n[Pre-Chorus]\n다투던 밤도 웃던 날들도\n모두 우리라서 소중했어\n\n[Chorus]\n고마워 내 곁에 있어 줘서\n민준아 너라서 다행이야\n앞으로 올 모든 날들도\n지금처럼 손 잡고 걸어가자\n\n[Bridge]\n천천히 가도 괜찮아\n같은 곳을 보고 있다면\n\n[Chorus]\n고마워 내 곁에 있어 줘서\n민준아 너라서 다행이야\n앞으로 올 모든 날들도\n지금처럼 손 잡고 걸어가자\n\n[Outro]\n삼 년 전 그날처럼\n오늘도 사랑해",
+      "duration": 120
+    },
+    {
+      "id": "ko_parents_trot",
+      "language": "ko",
+      "caption": "cheerful Korean trot song for a mother's 60th birthday, brass section, accordion, bouncy two-step rhythm, bright powerful female vocal, festive family party",
+      "bpm": 118,
+      "keyscale": "A minor",
+      "timesignature": "4",
+      "seed": 3003,
+      "lyrics": "[Verse 1]\n고생 많으셨어요 우리 엄마\n새벽마다 차려 주신 따뜻한 밥\n그 손길에 우리 가족 웃었죠\n오늘은 엄마가 주인공이에요\n\n[Chorus]\n엄마 엄마 사랑해요\n예순 번째 생신 축하드려요\n건강하게 오래오래\n우리 곁에 있어 주세요\n\n[Verse 2]\n흰머리가 늘어 가도\n엄마 미소는 그대로예요\n이제는 우리가 지켜 드릴게\n편히 웃으며 쉬세요\n\n[Chorus]\n엄마 엄마 사랑해요\n예순 번째 생신 축하드려요\n건강하게 오래오래\n우리 곁에 있어 주세요\n\n[Outro]\n엄마 사랑해요",
+      "duration": 120
+    },
+    {
+      "id": "en_birthday_indiepop",
+      "language": "en",
+      "caption": "upbeat indie pop birthday song, jangly electric guitar, driving drums, group vocal shouts, bright energetic female lead vocal, fun and celebratory",
+      "bpm": 128,
+      "keyscale": "D major",
+      "timesignature": "4",
+      "seed": 4004,
+      "lyrics": "[Verse 1]\nWake up, Emma, the sun is on your side\nCoffee's getting cold but the day is open wide\nTwenty-five candles and a sky of bright balloons\nEverybody's singing just a little out of tune\n\n[Chorus]\nHappy birthday, this one's all for you\nEvery wish you make is coming true\nTurn it up and dance around the room\nHappy birthday, Emma, this is your tune\n\n[Verse 2]\nRemember when we drove until the morning light\nLaughing at the radio and singing every line\nAnother year of stories that we haven't told\nHere's to all the good days, the new ones and the old\n\n[Chorus]\nHappy birthday, this one's all for you\nEvery wish you make is coming true\nTurn it up and dance around the room\nHappy birthday, Emma, this is your tune\n\n[Outro]\nHappy birthday, Emma",
+      "duration": 120
+    },
+    {
+      "id": "en_anniversary_soul",
+      "language": "en",
+      "caption": "classic soul ballad for an anniversary, Hammond organ, warm strings, brushed drums, rich expressive female vocal, intimate and timeless",
+      "bpm": 68,
+      "keyscale": "B♭ major",
+      "timesignature": "4",
+      "seed": 5005,
+      "lyrics": "[Verse 1]\nFive years since you held my hand that night\nUnderneath the city's yellow light\nWe were young and didn't have a plan\nNow every dream I have begins with where you stand\n\n[Chorus]\nDaniel, you're the place I call my home\nWith you I'm never walking on my own\nThrough every storm and every sunny day\nI'll love you more in every single way\n\n[Bridge]\nSlow dance in the kitchen, radio down low\nYou still make it feel like our very first hello\n\n[Chorus]\nDaniel, you're the place I call my home\nWith you I'm never walking on my own\nThrough every storm and every sunny day\nI'll love you more in every single way\n\n[Outro]\nHappy anniversary, my love",
+      "duration": 120
+    }
+  ]
+}

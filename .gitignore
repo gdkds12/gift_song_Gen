@@ -1,0 +1,6 @@
+ace_outputs/
+ace_outputs_wav/
+__pycache__/
+*.pyc
+.venv/
+.env
